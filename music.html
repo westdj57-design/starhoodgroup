@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/content.css">
 </head>
 <body>
 <header class="site-header">
@@ -20,11 +21,7 @@
 </header>
 <main>
 <section class="page-head"><div class="wrap"><a class="back" href="/">← Back to home</a><br><span class="num-badge">4</span><h1>Star Hood Artists Music</h1></div></section>
-<section class="block"><div class="wrap"><div class="grid-3">
-<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-</div></div></section>
+<section class="block"><div class="wrap" id="music-list"></div></section>
 </main>
 <footer class="site-footer">
 <div class="wrap">
@@ -39,10 +36,6 @@
 </div>
 </div>
 </footer>
-<script>
-const t=document.querySelector('.menu-toggle'),n=document.getElementById('main-nav');
-t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
+<script src="/site.js"></script>
 </body>
 </html>
