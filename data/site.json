@@ -69,7 +69,571 @@
    }
   }
  ],
- "music": [],
+ "music": {
+  "catalogs": [
+   {
+    "key": "zither",
+    "eyebrow": "Official discography",
+    "title": "The Zither Organ Catalogue",
+    "intro": "Every official release from Zither Organ in one place, from his debut single “BESTO” to his newest songs. Tap a song to watch it here.",
+    "platforms": {
+     "spotify": "https://open.spotify.com/artist/0LOY8lAAYI2Slg0IwPLo9u",
+     "apple": "https://music.apple.com/fr/artist/zither-organ/1767257003",
+     "audiomack": "https://audiomack.com/zitherorgan",
+     "youtube": "https://www.youtube.com/@zitherorgan"
+    },
+    "videos": [
+     {
+      "id": "eRv_Hk1p2QM",
+      "title": "SIBAYALI",
+      "artist": "Zither Organ ft. Carbon",
+      "dur": "1:52"
+     },
+     {
+      "id": "3f206h1x5KE",
+      "title": "NTACYADUTANYA",
+      "artist": "Zither Organ",
+      "dur": "2:02"
+     },
+     {
+      "id": "UE9ORQ0mkm8",
+      "title": "MAMA",
+      "artist": "Zither Organ",
+      "dur": "2:25"
+     },
+     {
+      "id": "LSb6BO9omvg",
+      "title": "LETTER TO MY EX",
+      "artist": "Zither Organ",
+      "dur": "2:21"
+     },
+     {
+      "id": "BkjnIGxOitg",
+      "title": "BYOSE NI MANA",
+      "artist": "Zither Organ",
+      "dur": "1:57"
+     },
+     {
+      "id": "T8-eiEK83hA",
+      "title": "MANA NIJYE UGARUTSE",
+      "artist": "Zither Organ",
+      "dur": "2:00"
+     },
+     {
+      "id": "wKScdS_6Kcg",
+      "title": "NDAMAZE II",
+      "artist": "Zither Organ",
+      "dur": "2:13"
+     },
+     {
+      "id": "uyJFE4tkUPM",
+      "title": "ZABURI YANJYE",
+      "artist": "Zither Organ",
+      "dur": "2:20"
+     },
+     {
+      "id": "ZC2pNPcikLs",
+      "title": "UMWAKA URASHIZE",
+      "artist": "Zither Organ ft. Carbon Mkapa",
+      "dur": "2:18"
+     },
+     {
+      "id": "p-qxh_GPQpw",
+      "title": "AKANYAMERICA",
+      "artist": "Zither Organ ft. Carbon Mkapa",
+      "dur": "1:51"
+     },
+     {
+      "id": "FIMfm0EF56M",
+      "title": "MESSAGE YIHUSE",
+      "artist": "Zither Organ",
+      "dur": "2:39"
+     },
+     {
+      "id": "V_h8JH25IIg",
+      "title": "NTIBAKWITAYEHO",
+      "artist": "Zither Organ",
+      "dur": "2:37"
+     },
+     {
+      "id": "esLqKpaGCMI",
+      "title": "KUGUKUNDA NIBYO NIZE",
+      "artist": "Zither Organ",
+      "dur": "2:18"
+     },
+     {
+      "id": "vJvumUSKQH0",
+      "title": "IMFURA ZIKUNDA",
+      "artist": "Zither Organ",
+      "dur": "2:24"
+     },
+     {
+      "id": "BfwvaXKhu4E",
+      "title": "ABANZI BARI SELIE",
+      "artist": "Zither Organ",
+      "dur": "1:58"
+     },
+     {
+      "id": "HnDSvPdL8K0",
+      "title": "HALLELUJAH",
+      "artist": "Zither Organ",
+      "dur": "2:34"
+     },
+     {
+      "id": "XgwgOHqEeYE",
+      "title": "M & U",
+      "artist": "Zither Organ",
+      "dur": "2:47"
+     },
+     {
+      "id": "bP3mkjSsO1A",
+      "title": "URUKUNDO N’IKI?",
+      "artist": "Zither Organ",
+      "dur": "3:05"
+     },
+     {
+      "id": "rh53BHGp3zc",
+      "title": "IYO NAKUNZE",
+      "artist": "Zither Organ ft. Zuri",
+      "dur": "2:46"
+     },
+     {
+      "id": "7aeCDsB44_I",
+      "title": "TUZABAHO",
+      "artist": "Zither Organ",
+      "dur": "1:54"
+     },
+     {
+      "id": "CnEc4mCIiYM",
+      "title": "UMUGISHA WAWE",
+      "artist": "Zither Organ ft. Me~Vah",
+      "dur": "2:55"
+     },
+     {
+      "id": "eTFuWLCDzwU",
+      "title": "NIKO NTEYE",
+      "artist": "Zither Organ",
+      "dur": "2:34"
+     },
+     {
+      "id": "nIVjsmnROyc",
+      "title": "VISION YA KIGALI",
+      "artist": "Zither Organ ft. Uzi",
+      "dur": "3:33"
+     },
+     {
+      "id": "VX2v5NL3w9E",
+      "title": "NKIRI MUTO",
+      "artist": "Zither Organ",
+      "dur": "3:19"
+     },
+     {
+      "id": "ZIn21lw4QiI",
+      "title": "IMFURA",
+      "artist": "Zither Organ",
+      "dur": "2:03"
+     },
+     {
+      "id": "WOaaXMFMp_w",
+      "title": "UZAMUREMA",
+      "artist": "Zither Organ",
+      "dur": "4:02"
+     },
+     {
+      "id": "EfbhGx9xGSI",
+      "title": "UMUBIRI",
+      "artist": "Zither Organ",
+      "dur": "3:03"
+     },
+     {
+      "id": "0YMgyeU2afs",
+      "title": "OYA UWO SIJYE",
+      "artist": "Zither Organ",
+      "dur": "3:23"
+     },
+     {
+      "id": "51InyDNew58",
+      "title": "WITUMA ATEGEREZA",
+      "artist": "Zither Organ",
+      "dur": "3:19"
+     },
+     {
+      "id": "_AoroAbm1Mk",
+      "title": "PRESSURE",
+      "artist": "Zither Organ ft. SM Popii",
+      "dur": "3:22"
+     },
+     {
+      "id": "0GPKtS6ipBQ",
+      "title": "NIJYE UGUKUNDA",
+      "artist": "Zither Organ",
+      "dur": "2:45"
+     },
+     {
+      "id": "cKQUEHBjoUY",
+      "title": "NTUNGORE",
+      "artist": "Zither Organ",
+      "dur": "2:33"
+     },
+     {
+      "id": "QG_HYLNCZTQ",
+      "title": "MESSAGE",
+      "artist": "Zither Organ",
+      "dur": "1:37"
+     },
+     {
+      "id": "JyftGmUV-No",
+      "title": "IFITE URUKUNDO",
+      "artist": "Zither Organ",
+      "dur": "3:08"
+     },
+     {
+      "id": "XcxjfhzaziM",
+      "title": "UZAMUKUMBURA",
+      "artist": "Zither Organ",
+      "dur": "2:16"
+     },
+     {
+      "id": "E-cjbO6IUdQ",
+      "title": "MUGENI",
+      "artist": "Zither Organ",
+      "dur": "2:39"
+     },
+     {
+      "id": "WrHl2ekThGk",
+      "title": "ROMA",
+      "artist": "Zither Organ",
+      "dur": "2:18"
+     },
+     {
+      "id": "EM9UO-KzdMo",
+      "title": "I’M SORRY",
+      "artist": "Zither Organ",
+      "dur": "2:59"
+     },
+     {
+      "id": "y1pLGaA1Prk",
+      "title": "LEGEND",
+      "artist": "Zither Organ",
+      "dur": "3:11"
+     },
+     {
+      "id": "atJebCbGO9w",
+      "title": "I’M STRONG",
+      "artist": "Zither Organ",
+      "dur": "1:57"
+     },
+     {
+      "id": "LEaB0E3f7Vs",
+      "title": "TUMESHOANA",
+      "artist": "Zither Organ",
+      "dur": "2:18"
+     },
+     {
+      "id": "60BOExzqKLw",
+      "title": "NZAJYA NIBUKA GUSENGA",
+      "artist": "Zither Organ",
+      "dur": "2:53"
+     },
+     {
+      "id": "0BlRy9F6DFY",
+      "title": "ENJOY",
+      "artist": "Zither Organ ft. Me Vah",
+      "dur": "2:22"
+     },
+     {
+      "id": "IoNmkpqYXAE",
+      "title": "BAZAVUGA",
+      "artist": "Zither Organ",
+      "dur": "1:54"
+     },
+     {
+      "id": "0U9RifR7lug",
+      "title": "MUDAMAZERA",
+      "artist": "Zither Organ ft. Zuri",
+      "dur": "3:08"
+     },
+     {
+      "id": "vWWGtUqp6WU",
+      "title": "ISONGI",
+      "artist": "Zither Organ",
+      "dur": "2:45"
+     },
+     {
+      "id": "PDxYZSx2bI0",
+      "title": "ABANJYE",
+      "artist": "Zither Organ ft. Carbon & Dix",
+      "dur": "2:55"
+     },
+     {
+      "id": "7mp-9GMttrk",
+      "title": "EX - YARAPFUYE",
+      "artist": "Zither Organ",
+      "dur": "2:19"
+     },
+     {
+      "id": "INtUd6YfROI",
+      "title": "KAZIMA",
+      "artist": "Zither Organ",
+      "dur": "2:30"
+     },
+     {
+      "id": "T_VFkLu-FC0",
+      "title": "ISHIME",
+      "artist": "Zither Organ",
+      "dur": "2:45"
+     },
+     {
+      "id": "E36HGiNVZWY",
+      "title": "UZABAZE",
+      "artist": "Zither Organ",
+      "dur": "2:02"
+     },
+     {
+      "id": "a6LYdkA93JI",
+      "title": "IFIYERI",
+      "artist": "Zither Organ",
+      "dur": "2:15"
+     },
+     {
+      "id": "AGAPhCJsVrc",
+      "title": "GEN Z",
+      "artist": "Zither Organ",
+      "dur": "2:16"
+     },
+     {
+      "id": "PnrCeL00_Pc",
+      "title": "ICUPA V2T",
+      "artist": "Zither Organ",
+      "dur": "2:22"
+     },
+     {
+      "id": "mRPU70B_4W8",
+      "title": "SCHOOL",
+      "artist": "Zither Organ",
+      "dur": "2:23"
+     },
+     {
+      "id": "l16VHWnLM9Q",
+      "title": "UMUGISHA",
+      "artist": "Zither Organ",
+      "dur": "2:25"
+     },
+     {
+      "id": "-ucU6dsCfW8",
+      "title": "IHOGOZA",
+      "artist": "Zither Organ",
+      "dur": "3:17"
+     },
+     {
+      "id": "GWKTjSb6BnM",
+      "title": "06 IREMA",
+      "artist": "Zither Organ",
+      "dur": "2:53"
+     },
+     {
+      "id": "tpZTmVY0P4k",
+      "title": "MUKUNDANE",
+      "artist": "Zither Organ",
+      "dur": "3:09"
+     },
+     {
+      "id": "sdzmfXfuV9Q",
+      "title": "VALENTINE",
+      "artist": "Zither Organ",
+      "dur": "2:39"
+     },
+     {
+      "id": "rg2X_KNVQy0",
+      "title": "SINDI DANGOTE",
+      "artist": "Zither Organ ft. Fik Fizzo",
+      "dur": "2:35"
+     },
+     {
+      "id": "RawUTw0bGaE",
+      "title": "UZATSINDA",
+      "artist": "Zither Organ",
+      "dur": "2:47"
+     },
+     {
+      "id": "2a0mhiBYrsw",
+      "title": "SINGLE",
+      "artist": "Zither Organ",
+      "dur": "3:02"
+     },
+     {
+      "id": "YcTff9cxzc0",
+      "title": "NTUZAKENE",
+      "artist": "Zither Organ",
+      "dur": "2:44"
+     },
+     {
+      "id": "mXy2bUjEhk4",
+      "title": "MY PEOPLE",
+      "artist": "Zither Organ Official Video",
+      "dur": "4:07"
+     },
+     {
+      "id": "SoJBQUait7Y",
+      "title": "UYU MWAKA",
+      "artist": "Zither Organ",
+      "dur": "2:49"
+     },
+     {
+      "id": "G0xJ2Hc2onY",
+      "title": "FREEDOM",
+      "artist": "Zither Organ",
+      "dur": "2:54"
+     },
+     {
+      "id": "assNQnIcYVA",
+      "title": "NTAMIRYANGO IKOMEYE",
+      "artist": "Zither Organ",
+      "dur": "3:15"
+     },
+     {
+      "id": "LRK8YNMrFPk",
+      "title": "UBU BAKORA IKI?",
+      "artist": "Zither Organ",
+      "dur": "3:07"
+     },
+     {
+      "id": "Vcj6gpt1jMA",
+      "title": "NDI OKAY",
+      "artist": "Zither Organ",
+      "dur": "2:17"
+     },
+     {
+      "id": "NxgWa3fMClg",
+      "title": "NIBUTSE BYINSHI MANA",
+      "artist": "Zither Organ",
+      "dur": "2:25"
+     },
+     {
+      "id": "nXPi9E5QxtE",
+      "title": "IBYO BINTU BIREKE",
+      "artist": "Zither Organ ft. Yee Fanta",
+      "dur": "2:56"
+     },
+     {
+      "id": "5ae6x9cnNXo",
+      "title": "YESU WEE",
+      "artist": "Zither Organ",
+      "dur": "2:17"
+     },
+     {
+      "id": "EuwwS8cJcU8",
+      "title": "BESTO",
+      "artist": "Zither Organ",
+      "dur": "3:16"
+     }
+    ]
+   },
+   {
+    "key": "starhood",
+    "eyebrow": "From the label",
+    "title": "Star Hood Songs",
+    "intro": "Releases from the Star Hood Group channel: full-album nonstop mixes, the Izasarambwe series, lyric videos and songs from Carbon.",
+    "platforms": {
+     "youtube": "https://www.youtube.com/@starhoodgroup"
+    },
+    "videos": [
+     {
+      "id": "KFSv8cPOKsk",
+      "title": "ALBUM 2 NONSTOP · PART 3",
+      "artist": "Zither Organ · Musana & Rushema · all songs",
+      "dur": "24:27"
+     },
+     {
+      "id": "xVRu-apM750",
+      "title": "ALBUM 2 NONSTOP · PART 2",
+      "artist": "Zither Organ · Ruzinga Album · all songs",
+      "dur": "25:27"
+     },
+     {
+      "id": "o242B6Y_z3U",
+      "title": "ALBUM 1 NONSTOP · PART 1",
+      "artist": "Zither Organ · Ruzinga Album · all songs",
+      "dur": "25:12"
+     },
+     {
+      "id": "0yOXRrbjZhQ",
+      "title": "ABANZI BARI SELIE?",
+      "artist": "Zither Organ · Official lyrics",
+      "dur": "1:59"
+     },
+     {
+      "id": "sunJJnr3qmM",
+      "title": "MUTIMA WU RUGO",
+      "artist": "Carbon Mkapa · Official",
+      "dur": "3:34"
+     },
+     {
+      "id": "Zt9CXxksS-A",
+      "title": "TOI",
+      "artist": "Carbon · Official video",
+      "dur": "2:55"
+     },
+     {
+      "id": "UHYy2DE9Jwo",
+      "title": "NI NTARE ZA SARAMBWE",
+      "artist": "Zither Organ",
+      "dur": "2:44"
+     },
+     {
+      "id": "mvNKoclP8h0",
+      "title": "SIBIGWARI IZASARAMBWE",
+      "artist": "Zither Organ",
+      "dur": "3:26"
+     },
+     {
+      "id": "ikADzwfKYcM",
+      "title": "GAKONDO Y’IZASARAMBWE",
+      "artist": "Zither Organ",
+      "dur": "3:44"
+     },
+     {
+      "id": "ZOk_XCr6euk",
+      "title": "UZABE INTWARI SARAMBWE",
+      "artist": "Zither Organ",
+      "dur": "2:55"
+     },
+     {
+      "id": "nxh-z9vw9Ng",
+      "title": "TUZABATSINDA [IZASARAMBWE 2]",
+      "artist": "Zither Organ",
+      "dur": "3:38"
+     },
+     {
+      "id": "pZqvuFTKqbc",
+      "title": "IZASARAMBWE [ABIWACU]",
+      "artist": "Zither Organ",
+      "dur": "3:31"
+     }
+    ]
+   }
+  ],
+  "channels": [
+   {
+    "name": "Zither Organ",
+    "handle": "@zitherorgan",
+    "url": "https://www.youtube.com/@zitherorgan",
+    "note": "Official artist channel"
+   },
+   {
+    "name": "Star Hood Group",
+    "handle": "@starhoodgroup",
+    "url": "https://www.youtube.com/@starhoodgroup",
+    "note": "The label channel"
+   },
+   {
+    "name": "Carbon Mkapa",
+    "handle": "@carbon384",
+    "url": "https://www.youtube.com/@carbon384",
+    "note": "Carbon’s channel"
+   }
+  ]
+ },
  "shop": [],
  "booking": {
   "email": "starhoodgroupinc@gmail.com",
