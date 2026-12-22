@@ -29,11 +29,47 @@
    "facebook": ""
   }
  ],
- "books": [],
+ "books": [
+  {
+   "title": "The Firstborn’s Heart",
+   "subtitle": "A Soldier with Responsibilities, a Human Being with Dreams.",
+   "author": "R. Aimable",
+   "cover": "/images/firstborns-heart-cover.jpg",
+   "authorPhoto": "/images/r-aimable-author.jpg",
+   "authorBio": "Zither Organ (Rukundo Aimable) is a Rwandan singer, recording artist, songwriter, filmmaker, and author. Known for his creativity and distinctive artistic vision, he is also the Founder and CEO of Star Hood Group Inc., where he continues to develop music and creative projects.",
+   "descTitle": "A Letter to Every Firstborn",
+   "description": "What does it feel like to carry responsibilities you never asked for?\n\nTo become strong when you are frightened, to provide when you barely have enough for yourself, and to keep fighting when nobody seems to understand what you are going through?\n\nBeing the firstborn is not always a privilege. Sometimes, it feels like being recruited into a war you never started.\n\nYou become a soldier for your family, carrying dreams bigger than your resources and responsibilities heavier than your shoulders.\n\nBut what happens when the soldier gets tired?\n\nWhat happens when the person everyone expects to be strong secretly needs someone to hold them together?\n\nIn The Firstborn’s Heart, R. Aimable explores the silent struggles of firstborns, the weight of family expectations, the battle against poverty, and the difficult journey of finding happiness without abandoning your responsibilities.\n\nThis is not a story about someone who has already won.\n\nIt is a letter from someone still fighting.\n\nA reminder that you can love your family, pursue your dreams, carry responsibilities and still deserve a life of your own.\n\nBecause sometimes, winning is not about conquering every battle. It is about surviving the journey without losing yourself.",
+   "versions": [
+    {
+     "name": "Summary Edition",
+     "pages": 18,
+     "note": "The whole book in 18 pages, for readers short on time.",
+     "rwf": 1000,
+     "usd": 1
+    },
+    {
+     "name": "Full Edition",
+     "pages": 48,
+     "note": "The complete book: every chapter, plus advice to fellow firstborns.",
+     "rwf": 1000,
+     "usd": 1
+    }
+   ],
+   "bundle": {
+    "name": "Both editions",
+    "rwf": 2000,
+    "usd": 2
+   }
+  }
+ ],
  "music": [],
  "shop": [],
  "booking": {
   "email": "starhoodgroupinc@gmail.com",
   "whatsapp": "+250781514263"
+ },
+ "payment": {
+  "momo": "0781514263",
+  "name": "Rukundo Aimable"
  }
 }
