@@ -634,7 +634,103 @@
    }
   ]
  },
- "shop": [],
+ "shop": {
+  "eyebrow": "Star Hood Studio",
+  "title": "Music for Sale & Studio Services",
+  "intro": "Want a song made for you? Our producers, songwriters and artists at Star Hood Studio can take your idea from a first melody to a finished, release-ready track. Choose a service below and message us. Tell us which one you need and we'll take it from there.",
+  "services": [
+   {
+    "key": "production",
+    "num": "01",
+    "title": "Music Production",
+    "tag": "Most requested",
+    "prices": [
+     [
+      "Rwanda",
+      "100,000 RWF"
+     ],
+     [
+      "International",
+      "$150"
+     ]
+    ],
+    "desc": "Full production of your song by our studio producers, ready for release.",
+    "includes": [
+     "Song production",
+     "Beat making",
+     "Mixing",
+     "Mastering"
+    ],
+    "note": "Songwriting and composition are not included. They are an additional service, priced on the value of the song and agreed together."
+   },
+   {
+    "key": "writing",
+    "num": "02",
+    "title": "Songwriting",
+    "tag": "",
+    "prices": [
+     [
+      "Melody + lyrics",
+      "$150"
+     ],
+     [
+      "Melody only",
+      "$75"
+     ],
+     [
+      "Complete songwriting",
+      "On request"
+     ]
+    ],
+    "desc": "Have an idea? Our writers turn it into melodies and lyrics that fit your voice.",
+    "includes": [
+     "Melody and lyrics written from your idea",
+     "Melody-only option",
+     "Complete songwriting and composition"
+    ],
+    "note": "Complete songwriting is priced by our writers and composers, based on the song’s genre and value."
+   },
+   {
+    "key": "feature",
+    "num": "03",
+    "title": "Features & Marketing",
+    "tag": "",
+    "prices": [
+     [
+      "Price",
+      "By proposal"
+     ]
+    ],
+    "desc": "Collaborate with Star Hood Group artists on your song, or let us market your music.",
+    "includes": [
+     "Featuring fees for our artists",
+     "Artist collaborations",
+     "Music marketing campaigns"
+    ],
+    "note": "Send us your proposal and we’ll agree the fee together."
+   },
+   {
+    "key": "publish",
+    "num": "04",
+    "title": "Book Publishing & Film Scripts",
+    "tag": "",
+    "prices": [
+     [
+      "Price",
+      "By proposal"
+     ]
+    ],
+    "desc": "Publish your book with Star Hood Group, or have a story or film script written for you.",
+    "includes": [
+     "Book publishing",
+     "Written film scripts",
+     "Story writing"
+    ],
+    "note": "Send us your proposal and we’ll agree the terms together."
+   }
+  ],
+  "trust": "Always ask for a receipt and a signed contract before the work is finished or the deal is closed. It protects you and us."
+ },
  "booking": {
   "email": "starhoodgroupinc@gmail.com",
   "whatsapp": "+250781514263"
