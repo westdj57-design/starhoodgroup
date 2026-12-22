@@ -59,6 +59,13 @@
     "name": "Both editions",
     "rwf": 2000,
     "usd": 2
+   },
+   "gift": {
+    "title": "IMFURA",
+    "artist": "Zither Organ",
+    "audio": "/audio/imfura.mp3",
+    "heading": "Thank you, firstborn",
+    "message": "Thank you for buying The Firstborn’s Heart. Your support means more than you know. As a thank-you, every copy comes with a free gift: “IMFURA” by Zither Organ in full-quality WAV, a song for every firstborn still fighting. We send it to you together with your book."
    }
   }
  ],

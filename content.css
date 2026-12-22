@@ -122,3 +122,30 @@
 .bk-back img{width:50%}
 .bk-back p{font-size:calc(var(--w)*.041);line-height:1.34}
 .bk-back-l{padding-top:calc(var(--w)*.03)}
+
+/* thank-you bar */
+.ty{margin-top:28px;display:flex;align-items:center;gap:22px;border-radius:20px;padding:24px 26px;background:linear-gradient(120deg,#f4efe8,#efe4d2);border:1px solid #e6dccd}
+.ty-art{flex:none;width:58px;height:58px;border-radius:16px;background:var(--black);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.ty-art svg{width:28px;height:28px}
+.ty-body{flex:1}
+.ty-k{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#8a6a2c}
+.ty h3{font-family:"Bodoni Moda",Georgia,serif;font-size:1.5rem;font-weight:600;margin:2px 0 6px}
+.ty p{font-family:"EB Garamond",Georgia,serif;font-size:1.1rem;line-height:1.5;color:#3d3833}
+.ty-play{flex:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;border:0;border-radius:999px;background:var(--black);color:#fff;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.ty-play svg{width:18px;height:18px}
+/* now-playing bar */
+.np{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:12px;background:rgba(14,13,12,.94);backdrop-filter:blur(10px);color:#fff;border-radius:18px;padding:8px 8px 8px 8px;width:min(420px,calc(100% - 24px));box-shadow:0 18px 40px -16px rgba(0,0,0,.55)}
+.np img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none}
+.np-t{flex:1;min-width:0}
+.np-t b{display:block;font-size:.95rem;letter-spacing:.06em}
+.np-t span{display:block;font-size:.78rem;color:#bdb4a8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.np-bar{height:3px;background:rgba(255,255,255,.18);border-radius:3px;margin-top:6px;overflow:hidden}
+.np-bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s linear}
+.np-btn{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#111;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.np-btn svg{width:20px;height:20px}
+.np.wait .np-btn{animation:npPulse 1.4s ease-in-out infinite}
+.np.wait .np-t span::after{content:" · tap anywhere to play"}
+@keyframes npPulse{0%,100%{box-shadow:0 0 0 0 rgba(232,176,74,.6)}50%{box-shadow:0 0 0 10px rgba(232,176,74,0)}}
+.np.on img{animation:npSpin 0s}
+body:has(.np) .site-footer{padding-bottom:90px}
+@media (max-width:640px){.ty{flex-direction:column;align-items:flex-start}.ty-play{width:100%;justify-content:center}}
