@@ -17,7 +17,7 @@ const empty=t=>`<p class="empty">${t}</p>`;
 function artists(list,el){el.innerHTML=list.map((a,k)=>{
  const ph=(a.photos||[]).filter(Boolean);
  const slides=ph.length?`<div class="slides">${ph.map((p,i)=>`<img src="${url(p)}" alt="${esc(a.name)}" class="${i?'':'on'}">`).join('')}</div>${ph.length>1?`<div class="dots">${ph.map((p,i)=>`<button class="${i?'':'on'}" aria-label="Photo ${i+1}"></button>`).join('')}</div>`:'<div style="height:18px"></div>'}`:`<div class="slides ph">${esc(a.name)} photo</div><div style="height:18px"></div>`;
- const soc=['tiktok','instagram','youtube','facebook'].map(s=>`<a class="social-btn" href="${url(a[s])||'#'}" target="_blank" rel="noopener">${IC[s]}${NM[s]}</a>`).join('');
+ const soc=['tiktok','instagram','youtube','facebook'].filter(s=>url(a[s])).map(s=>`<a class="social-btn" href="${url(a[s])||'#'}" target="_blank" rel="noopener">${IC[s]}${NM[s]}</a>`).join('');
  return `${k?'<div class="artist-sep"></div>':''}<div class="artist-feature"><div class="bio"><span class="eyebrow dark">Star Hood Group artist</span><h2>${esc(a.name)}</h2>${a.role?`<div class="role">${esc(a.role)}</div>`:''}${md(a.bio)}</div><div class="slider">${slides}<div class="social-grid">${soc}</div></div></div>`}).join('')||empty('Artists coming soon.');
  el.querySelectorAll('.slider').forEach(sl=>{const s=[...sl.querySelectorAll('.slides img')],d=[...sl.querySelectorAll('.dots button')];if(s.length<2)return;let i=0,t;
   const go=n=>{s[i].classList.remove('on');d[i].classList.remove('on');i=n;s[i].classList.add('on');d[i].classList.add('on')};
