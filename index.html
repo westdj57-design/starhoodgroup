@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Starhood Group — Music label and publisher in Kigali</title>
-<meta name="description" content="Starhood Group is a music label and publisher based in Kigali, Rwanda.">
+<title>Star Hood Group — Music. Creativity. Publishing. Marketing.</title>
+<meta name="description" content="Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent. Music, publishing, visuals and marketing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -50,15 +50,28 @@ main{flex:1}
 section.block{padding:96px 0}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
 .section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin-top:10px}
+.section-head p{color:var(--muted);max-width:52ch}
 .link-arrow{font-weight:600;font-size:.95rem;display:inline-flex;gap:6px;align-items:center}
 .link-arrow:hover{text-decoration:underline;text-underline-offset:4px}
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .about h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.12;font-weight:800;margin-top:10px}
 .about p{color:var(--muted);font-size:1.05rem;margin-bottom:16px}
-.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
-.pillar{border:1px solid var(--line);border-radius:16px;padding:22px}
-.pillar strong{display:block;font-size:1.05rem;margin-bottom:6px}
-.pillar span{color:var(--muted);font-size:.93rem}
+.divisions{background:var(--soft)}
+.div-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.division{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;position:relative;transition:transform .25s,box-shadow .25s}
+.division:hover{transform:translateY(-4px);box-shadow:0 20px 40px -28px rgba(0,0,0,.35)}
+.division .num{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+.division h3{font-size:1.4rem;letter-spacing:-.02em;margin:10px 0 2px}
+.division .sub{font-weight:600;color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.division p{color:var(--muted);font-size:.98rem}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.vm-card{background:var(--black);color:#fff;border-radius:24px;padding:40px;position:relative;overflow:hidden}
+.vm-card::after{content:"";position:absolute;right:-80px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(232,176,74,.3),transparent 65%)}
+.vm-card .eyebrow{position:relative}
+.vm-card p{font-size:1.2rem;line-height:1.5;margin-top:16px;position:relative;color:rgba(255,255,255,.88)}
+.tagline{text-align:center;padding:72px 0 0}
+.tagline h2{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.035em;font-weight:800;line-height:1.1}
+.tagline h2 span{color:var(--accent)}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .ph{background:repeating-linear-gradient(45deg,#ececec 0 12px,#f4f4f4 12px 24px);display:grid;place-items:center;color:#8a8a8a;font-size:.85rem;font-weight:500;text-align:center;padding:12px}
 .artist{display:block}
@@ -97,6 +110,7 @@ section.block{padding:96px 0}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (max-width:960px){
+.div-grid,.vm{grid-template-columns:1fr}
 .hero .wrap{grid-template-columns:1fr;padding-top:80px;padding-bottom:80px}
 .hero-art{max-width:360px}
 .about .wrap{grid-template-columns:1fr;gap:32px}
@@ -112,8 +126,8 @@ section.block{padding:96px 0}
 .main-nav a::after{display:none}
 .header-actions .btn-pill{height:36px;padding:0 14px;font-size:.88rem}
 section.block{padding:72px 0}
-.pillars{grid-template-columns:1fr}
 .cta{padding:44px 28px}
+.vm-card{padding:32px}
 }
 @media (max-width:540px){.grid-3{grid-template-columns:1fr}}
 </style>
@@ -140,9 +154,9 @@ section.block{padding:72px 0}
 <section class="hero">
 <div class="wrap">
 <div>
-<span class="eyebrow">Music label &amp; publisher · Kigali</span>
-<h1>Music and stories <span>from Kigali</span> to the world.</h1>
-<p>Starhood Group is a music label and publisher based in Kigali, Rwanda. We release music and publish books by the artists and writers we believe in.</p>
+<span class="eyebrow">Music. Creativity. Publishing. Marketing.</span>
+<h1>Where creativity becomes <span>opportunity.</span></h1>
+<p>Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent.</p>
 <div class="ctas">
 <a href="#music" class="btn-pill btn-light">Listen to our releases</a>
 <a href="#artists" class="btn-pill btn-outline-light">Meet the artists</a>
@@ -150,23 +164,43 @@ section.block{padding:72px 0}
 </div>
 <div class="hero-art" aria-hidden="true">
 <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#e8b04a" stroke-width="1.2" opacity=".5"/><circle cx="50" cy="50" r="34" stroke="#fff" stroke-width="1" opacity=".25"/><circle cx="50" cy="50" r="22" stroke="#fff" stroke-width="1" opacity=".2"/><circle cx="50" cy="50" r="6" fill="#e8b04a"/><path d="M50 14l3.2 8.4 9 .6-7 5.6 2.3 8.7L50 32.6l-7.5 4.7 2.3-8.7-7-5.6 9-.6z" fill="#e8b04a"/></svg>
-<span class="tag">Starhood Group</span>
+<span class="tag">Star Hood Group</span>
 </div>
 </div>
 </section>
-<section class="block about">
+<section class="block about" id="about">
 <div class="wrap">
 <div class="reveal">
 <span class="eyebrow dark">About us</span>
-<h2>A home for artists and writers in Kigali.</h2>
+<h2>A home for creativity, innovation, artistic expression, and business opportunities.</h2>
 </div>
 <div class="reveal">
-<p>Starhood Group is a music label and publisher in Kigali. We work with artists on their releases and with writers on their books, and share their work with listeners and readers everywhere.</p>
-<div class="pillars">
-<div class="pillar"><strong>Music</strong><span>Recording, releasing and promoting our artists' music.</span></div>
-<div class="pillar"><strong>Publishing</strong><span>Bringing books by our writers to readers.</span></div>
+<p>Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent. Founded by music artist and entrepreneur Zither Organ (Rukundo Aimable), Star Hood Group is a home for creativity, innovation, artistic expression, and business opportunities.</p>
+<p>Operating as a creative hub, Star Hood Group brings together talented music artists, songwriters, music producers, video directors, authors, and other creative professionals under one platform.</p>
 </div>
 </div>
+</section>
+<section class="block divisions" id="divisions">
+<div class="wrap">
+<div class="section-head reveal">
+<div><span class="eyebrow dark">What we do</span><h2>Four creative divisions</h2></div>
+<p>Our company operates across four major creative divisions.</p>
+</div>
+<div class="div-grid">
+<article class="division reveal"><span class="num">01</span><h3>Star Hood Music</h3><div class="sub">Music Rebel</div><p>Our music division is dedicated to artist and songwriter management, music development, production, and career growth. We bring together talented artists, songwriters, music producers, and music professionals to create, develop, and deliver exceptional musical projects. We believe in building careers, developing talent, and giving creative minds a platform to reach their full potential.</p></article>
+<article class="division reveal"><span class="num">02</span><h3>Star Hood Publishing</h3><div class="sub">House of Authors</div><p>We are also a publishing house committed to promoting literature, storytelling, knowledge, and creative writing. We provide a home for authors, writers, and storytellers, including R. Aimable and other emerging and established literary talents. Our mission is to bring meaningful stories and ideas to readers through publishing and distribution.</p></article>
+<article class="division reveal"><span class="num">03</span><h3>Star Hood Visuals</h3><div class="sub">Creative Production</div><p>We bring stories and artistic visions to life through visual creativity. Working with talented video directors and creative professionals, we develop music videos, visual content, and other creative productions that connect artists with their audiences.</p></article>
+<article class="division reveal"><span class="num">04</span><h3>Star Hood Marketing</h3><div class="sub">Creative Marketing Agency</div><p>We transform creativity into marketing opportunities. Through our artists, music, authors, and creative network, we develop promotional campaigns, brand collaborations, advertising opportunities, and innovative marketing solutions that connect businesses with audiences.</p></article>
+</div>
+</div>
+</section>
+<section class="block" id="vision">
+<div class="wrap">
+<div class="vm">
+<div class="vm-card reveal"><span class="eyebrow">Our vision</span><p>To build a powerful creative ecosystem where music, literature, visual arts, and marketing work together to create opportunities, develop talent, inspire people, and build sustainable creative businesses.</p></div>
+<div class="vm-card reveal"><span class="eyebrow">Our mission</span><p>To discover talent, empower creators, manage artistic careers, publish meaningful works, and connect creativity with the global marketplace.</p></div>
+</div>
+<div class="tagline reveal"><h2>STAR HOOD GROUP — <span>Where Creativity Becomes Opportunity.</span></h2></div>
 </div>
 </section>
 <section class="block" id="artists">
@@ -212,8 +246,8 @@ section.block{padding:72px 0}
 <div class="wrap">
 <div class="cta reveal">
 <div>
-<h2>Want to work with Starhood?</h2>
-<p>Artists, writers and partners — get in touch and tell us about your project.</p>
+<h2>Want to work with Star Hood Group?</h2>
+<p>Artists, songwriters, producers, directors, authors and brands — get in touch and tell us about your project.</p>
 </div>
 <div class="ctas">
 <a href="mailto:hello@starhoodgroup.com" class="btn-pill btn-light">Email us</a>
@@ -235,7 +269,7 @@ section.block{padding:72px 0}
 <li><a href="#" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7L10 9.3z"/></svg></a></li>
 </ul>
 <nav class="footer-links" aria-label="Footer">
-<span>&copy; <span id="year">2026</span> Starhood Group</span>
+<span>&copy; <span id="year">2026</span> Star Hood Group</span>
 <a href="/contact">Contact</a>
 <a href="/terms">Terms &amp; Conditions</a>
 <a href="/privacy">Privacy</a>
