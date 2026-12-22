@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Star Hood Group</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0b0b0b;--muted:#5a5a5a;--soft:#f3f3f3;--line:#e3e3e3;--accent:#e8b04a;--ok:#1f8a4c;--err:#c0392b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--soft);color:#111;line-height:1.5}
+header{background:var(--black);color:#fff;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b{font-size:1.15rem;letter-spacing:-.02em}header b span{color:var(--accent)}
+header a,header button{color:#fff;font-size:.9rem;background:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;cursor:pointer;text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:28px 20px 80px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:20px}
+h1{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:6px}h2{font-size:1.2rem;margin-bottom:14px}
+p.note{color:var(--muted);font-size:.93rem;margin-bottom:14px}
+ol{padding-left:20px;color:#333;font-size:.93rem;margin-bottom:16px}ol li{margin-bottom:6px}
+label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+input[type=text],input[type=password],input[type=url],textarea{width:100%;padding:11px 13px;border:1px solid #ccc;border-radius:10px;font:inherit;font-size:.95rem;background:#fff}
+textarea{min-height:180px;resize:vertical}
+.hint{color:var(--muted);font-size:.8rem;margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--black);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:inherit;font-weight:600;font-size:.93rem;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:wait}.btn.ghost{background:#fff;color:#111;border:1px solid #ccc}.btn.danger{background:#fff;color:var(--err);border:1px solid #e6b3ad}
+.btn.sm{padding:6px 12px;font-size:.82rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{border:1px solid #ccc;background:#fff;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}
+.tabs button.on{background:var(--black);color:#fff;border-color:var(--black)}
+.item{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.thumb{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#eee;flex:none}
+.item .t{flex:1;min-width:0}.item .t b{display:block}.item .t span{color:var(--muted);font-size:.85rem}
+.item .acts{display:flex;gap:6px;flex-wrap:wrap}
+.pics{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0}
+.pic{position:relative}.pic img{width:90px;height:110px;object-fit:cover;border-radius:10px;display:block}
+.pic button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.7);color:#fff;cursor:pointer;line-height:1}
+.pic.new img{outline:3px solid var(--accent)}
+.row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+#status{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--black);color:#fff;padding:12px 20px;border-radius:999px;font-size:.92rem;display:none;max-width:92vw;text-align:center;z-index:9}
+#status.ok{background:var(--ok)}#status.err{background:var(--err)}
+.hidden{display:none}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><b>STAR HOOD GROUP <span>Admin</span></b><div><a href="/" target="_blank">View website</a> <button id="logout" class="hidden">Log out</button></div></header>
+<main>
+<section id="login" class="card">
+<h1>Admin sign in</h1>
+<p class="note">This portal saves your changes straight to the website. To unlock it, paste your GitHub key. You only need to create it once.</p>
+<ol>
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → New fine-grained token</a> (signed in as westdj57-design).</li>
+<li>Name it <b>Star Hood Admin</b>, choose an expiry, and under <b>Repository access</b> pick <b>Only select repositories → starhoodgroup</b>.</li>
+<li>Under <b>Permissions → Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
+<li>Click <b>Generate token</b>, copy it and paste it below.</li>
+</ol>
+<label for="tok">GitHub key</label>
+<input type="password" id="tok" autocomplete="off" placeholder="github_pat_…">
+<label style="font-weight:500"><input type="checkbox" id="remember" checked> Remember on this device</label>
+<div class="row"><button class="btn" id="signin">Unlock admin</button></div>
+</section>
+
+<section id="app" class="hidden">
+<div class="tabs" id="tabs"></div>
+<div class="card" id="listCard"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px"><h2 id="listTitle" style="margin:0"></h2><button class="btn sm" id="addBtn">+ Add new</button></div><div id="list"></div></div>
+<div class="card hidden" id="formCard"><h2 id="formTitle"></h2><form id="form" onsubmit="return false"></form>
+<div class="row"><button class="btn" id="saveBtn">Save &amp; publish</button><button class="btn ghost" id="cancelBtn">Cancel</button></div></div>
+</section>
+</main>
+<div id="status"></div>
+<script>
+const OWNER='westdj57-design',REPO='starhoodgroup',BRANCH='main',DATA='data/site.json';
+const S={
+ artists:{label:'Artists',one:'artist',f:[['name','Artist name'],['role','Short line under the name','e.g. Singer · Songwriter'],['bio','Biography','textarea','Blank line = new paragraph. Start a line with ## for a heading, or - for a bullet point. Wrap words in **double stars** for bold.'],['photos','Photos (slideshow)','images'],['tiktok','TikTok link','url'],['instagram','Instagram link','url'],['youtube','YouTube link','url'],['facebook','Facebook link','url']],title:x=>x.name,sub:x=>x.role,pic:x=>(x.photos||[])[0]},
+ books:{label:'Books',one:'book',f:[['title','Book title'],['author','Author'],['cover','Book cover','image'],['description','Short description','textarea'],['link','Link to buy or read','url']],title:x=>x.title,sub:x=>x.author,pic:x=>x.cover},
+ music:{label:'Music',one:'song',f:[['title','Song title'],['artist','Artist'],['year','Year'],['cover','Cover art','image'],['spotify','Spotify link','url'],['apple','Apple Music link','url'],['youtube','YouTube link','url'],['audiomack','Audiomack link','url'],['boomplay','Boomplay link','url']],title:x=>x.title,sub:x=>[x.artist,x.year].filter(Boolean).join(' · '),pic:x=>x.cover},
+ shop:{label:'Music for Sale',one:'item for sale',f:[['title','Song or album title'],['artist','Artist'],['price','Price','text','e.g. 5,000 RWF or $5'],['cover','Cover art','image'],['buy','Buy link','url','Payment or store link. Leave empty to send buyers to the Contact page.']],title:x=>x.title,sub:x=>[x.artist,x.price].filter(Boolean).join(' · '),pic:x=>x.cover}
+};
+let token='',data=null,sha=null,tab='artists',editing=-1,pending={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const enc=s=>btoa(unescape(encodeURIComponent(s))),dec=b=>decodeURIComponent(escape(atob(b.replace(/\n/g,''))));
+const srcOf=p=>!p?'':/^https?:/.test(p)?p:'https://raw.githubusercontent.com/'+OWNER+'/'+REPO+'/'+BRANCH+p;
+function say(m,k,ms){const s=$('status');s.textContent=m;s.className=k||'';s.style.display='block';clearTimeout(say.t);if(ms!==0)say.t=setTimeout(()=>s.style.display='none',ms||4000)}
+async function api(path,opt={}){const r=await fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+path,{...opt,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.body?{'Content-Type':'application/json'}:{})}});
+ if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const e=new Error(m||('Error '+r.status));e.status=r.status;throw e}return r.json()}
+async function load(){const r=await api('/contents/'+DATA+'?ref='+BRANCH+'&t='+Date.now());sha=r.sha;data=JSON.parse(dec(r.content));for(const k in S)data[k]=data[k]||[]}
+async function saveData(msg){const body={message:msg,content:enc(JSON.stringify(data,null,1)),sha,branch:BRANCH};
+ try{const r=await api('/contents/'+DATA,{method:'PUT',body:JSON.stringify(body)});sha=r.content.sha}
+ catch(e){if(e.status===409){const keep=data;await load();data=keep;body.sha=sha;const r=await api('/contents/'+DATA,{method:'PUT',body:JSON.stringify(body)});sha=r.content.sha}else throw e}}
+function slug(s){return String(s||'item').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'item'}
+function resize(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const m=1400,sc=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.85).split(',')[1])};im.onerror=()=>no(new Error('That file is not a picture I can read'));im.src=u})}
+async function upload(file,name){const b=await resize(file),path='images/'+slug(name)+'-'+Date.now()+Math.floor(Math.random()*1000)+'.jpg';await api('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Upload '+path,content:b,branch:BRANCH})});return '/'+path}
+function tabs(){$('tabs').innerHTML=Object.keys(S).map(k=>`<button class="${k===tab?'on':''}" data-k="${k}">${S[k].label}</button>`).join('');$('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=b.dataset.k;closeForm();render()})}
+function render(){tabs();const s=S[tab],L=data[tab];$('listTitle').textContent=s.label;$('addBtn').textContent='+ Add '+s.one;
+ $('list').innerHTML=L.length?L.map((x,i)=>`<div class="item">${s.pic(x)?`<img class="thumb" src="${esc(srcOf(s.pic(x)))}" alt="">`:'<div class="thumb"></div>'}<div class="t"><b>${esc(s.title(x)||'(no name)')}</b><span>${esc(s.sub(x)||'')}</span></div><div class="acts"><button class="btn ghost sm" data-a="up" data-i="${i}" ${i?'':'disabled'}>↑</button><button class="btn ghost sm" data-a="down" data-i="${i}" ${i<L.length-1?'':'disabled'}>↓</button><button class="btn ghost sm" data-a="edit" data-i="${i}">Edit</button><button class="btn danger sm" data-a="del" data-i="${i}">Delete</button></div></div>`).join(''):`<p class="note" style="margin:10px 0 0">Nothing here yet. Click “Add ${s.one}”.</p>`;
+ $('list').querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>act(b.dataset.a,+b.dataset.i))}
+async function act(a,i){const L=data[tab];if(a==='edit')return openForm(i);
+ if(a==='del'&&!confirm('Delete “'+(S[tab].title(L[i])||'this item')+'” from the website?'))return;
+ const old=JSON.parse(JSON.stringify(L));if(a==='del')L.splice(i,1);if(a==='up')[L[i-1],L[i]]=[L[i],L[i-1]];if(a==='down')[L[i+1],L[i]]=[L[i],L[i+1]];
+ lock(true);say('Publishing…','',0);try{await saveData((a==='del'?'Delete ':'Reorder ')+S[tab].one);say('Done! The website updates in about a minute.','ok');render()}catch(e){data[tab]=old;say('Could not save: '+e.message,'err',8000);render()}lock(false)}
+function openForm(i){editing=i;pending={};const s=S[tab],x=i>=0?data[tab][i]:{};$('formTitle').textContent=(i>=0?'Edit ':'Add ')+s.one;
+ $('form').innerHTML='<div class="grid2">'+s.f.map(([k,lab,type,hint])=>{type=type||'text';const v=x[k];let h=`<div style="${['textarea','images','image'].includes(type)?'grid-column:1/-1':''}"><label for="f_${k}">${lab}</label>`;
+  if(type==='textarea')h+=`<textarea id="f_${k}">${esc(v)}</textarea>`;
+  else if(type==='image'){h+=`<div class="pics" id="p_${k}"></div><input type="file" accept="image/*" id="f_${k}">`}
+  else if(type==='images'){h+=`<div class="pics" id="p_${k}"></div><input type="file" accept="image/*" multiple id="f_${k}"><div class="hint">You can pick several photos at once. The first photo shows first.</div>`}
+  else h+=`<input type="${type==='url'?'url':'text'}" id="f_${k}" value="${esc(v)}" placeholder="${type==='url'?'https://…':''}">`;
+  if(hint&&type!=='images')h+=`<div class="hint">${esc(hint)}</div>`;return h+'</div>'}).join('')+'</div>';
+ s.f.forEach(([k,,type])=>{if(type==='image'||type==='images'){pending[k]={keep:type==='images'?[...(x[k]||[])]:(x[k]?[x[k]]:[]),add:[],multi:type==='images'};pics(k);$('f_'+k).onchange=e=>{const P=pending[k],fs=[...e.target.files];if(!P.multi){P.keep=[];P.add=fs.slice(0,1)}else P.add.push(...fs);e.target.value='';pics(k)}}});
+ $('formCard').classList.remove('hidden');$('formCard').scrollIntoView({behavior:'smooth'})}
+function pics(k){const P=pending[k];$('p_'+k).innerHTML=P.keep.map((p,j)=>`<div class="pic"><img src="${esc(srcOf(p))}" alt=""><button type="button" data-k="${j}" title="Remove">×</button></div>`).join('')+P.add.map((f,j)=>`<div class="pic new"><img src="${URL.createObjectURL(f)}" alt=""><button type="button" data-n="${j}" title="Remove">×</button></div>`).join('');
+ $('p_'+k).querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.k!==undefined)P.keep.splice(+b.dataset.k,1);else P.add.splice(+b.dataset.n,1);pics(k)})}
+function closeForm(){editing=-1;pending={};$('formCard').classList.add('hidden')}
+function lock(on){document.querySelectorAll('.btn').forEach(b=>b.disabled=on)}
+async function save(){const s=S[tab],x=editing>=0?JSON.parse(JSON.stringify(data[tab][editing])):{};
+ s.f.forEach(([k,,type])=>{if(type!=='image'&&type!=='images')x[k]=$('f_'+k).value.trim()});
+ const name=x[s.f[0][0]];if(!name){say('Please fill in the '+s.f[0][1].toLowerCase()+'.','err');return}
+ lock(true);try{for(const [k,P] of Object.entries(pending)){const out=[...P.keep];for(let j=0;j<P.add.length;j++){say('Uploading picture '+(j+1)+' of '+P.add.length+'…','',0);out.push(await upload(P.add[j],name))}x[k]=P.multi?out:(out[0]||'')}
+  say('Publishing…','',0);const old=data[tab].slice();if(editing>=0)data[tab][editing]=x;else data[tab].push(x);
+  try{await saveData((editing>=0?'Update ':'Add ')+s.one+': '+name)}catch(e){data[tab]=old;throw e}
+  say('Saved! The website updates in about a minute.','ok',6000);closeForm();render()}
+ catch(e){say('Could not save: '+e.message,'err',8000)}lock(false)}
+async function signin(t){token=t;say('Checking key…','',0);try{await load();if($('remember').checked)localStorage.setItem('shg_tok',t);else sessionStorage.setItem('shg_tok',t);$('login').classList.add('hidden');$('app').classList.remove('hidden');$('logout').classList.remove('hidden');render();say('Welcome back!','ok',2000)}
+ catch(e){token='';say(e.status===401?'That key was not accepted. Please check it and try again.':e.status===404?'The key cannot see the starhoodgroup repository. Give it access to that repository.':'Could not sign in: '+e.message,'err',8000)}}
+$('signin').onclick=()=>{const t=$('tok').value.trim();if(t)signin(t)};$('tok').onkeydown=e=>{if(e.key==='Enter')$('signin').click()};
+$('logout').onclick=()=>{localStorage.removeItem('shg_tok');sessionStorage.removeItem('shg_tok');location.reload()};
+$('addBtn').onclick=()=>openForm(-1);$('cancelBtn').onclick=closeForm;$('saveBtn').onclick=save;
+const saved=localStorage.getItem('shg_tok')||sessionStorage.getItem('shg_tok');if(saved)signin(saved);
+</script>
+</body>
+</html>
