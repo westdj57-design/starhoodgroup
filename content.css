@@ -18,3 +18,11 @@
 .empty{color:var(--muted);text-align:center;padding:40px 0;font-size:1.05rem}
 @media (max-width:860px){.artist-feature{grid-template-columns:1fr}.slider{position:static;order:-1}}
 .slides.ph{background:repeating-linear-gradient(45deg,#ececec 0 12px,#f4f4f4 12px 24px);display:grid;place-items:center;color:#8a8a8a}
+
+.book-row{display:flex;gap:10px;margin-top:12px}
+.book-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 18px;border-radius:14px;background:var(--black);color:#fff;font-weight:700;font-size:1rem;letter-spacing:.01em;transition:background .2s,transform .15s}
+.book-btn:hover{background:#2a2a2a}.book-btn:active{transform:scale(.98)}
+.book-btn svg{width:20px;height:20px;flex:none}
+.wa-btn{flex:none;width:52px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:14px;background:#25D366;color:#fff;transition:filter .2s,transform .15s}
+.wa-btn:hover{filter:brightness(.92)}.wa-btn:active{transform:scale(.96)}
+.wa-btn svg{width:26px;height:26px}

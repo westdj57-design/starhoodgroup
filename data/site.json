@@ -31,5 +31,9 @@
  ],
  "books": [],
  "music": [],
- "shop": []
+ "shop": [],
+ "booking": {
+  "email": "starhoodgroupinc@gmail.com",
+  "whatsapp": "+250781514263"
+ }
 }
