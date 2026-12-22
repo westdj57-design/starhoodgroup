@@ -30,32 +30,15 @@ img{max-width:100%;display:block}
 .btn-pill:active{transform:scale(.97)}
 .btn-light{background:#fff;color:var(--black);border-color:#fff}
 .btn-light:hover{background:#eee}
-.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .menu-toggle{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;align-items:center;justify-content:center;color:var(--black)}
 main{flex:1}
-.hero{background:var(--black);color:#fff;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 85% 10%,rgba(232,176,74,.28),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(120,90,255,.18),transparent 60%)}
-.hero .wrap{position:relative;padding-top:110px;padding-bottom:110px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--accent)}
 .eyebrow::before{content:"";width:18px;height:1.5px;background:currentColor}
 .eyebrow.dark{color:var(--muted)}
-.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:18px 0 20px}
-.hero h1 span{color:var(--accent)}
-.hero p{color:rgba(255,255,255,.72);font-size:1.1rem;max-width:46ch;margin-bottom:32px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero-art{aspect-ratio:1;border-radius:24px;background:linear-gradient(135deg,#1d1d1d,#2a2418);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;position:relative}
-.hero-art svg{width:56%;opacity:.9}
-.hero-art .tag{position:absolute;left:18px;bottom:18px;font-size:.8rem;color:rgba(255,255,255,.55)}
 section.block{padding:96px 0}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
 .section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin-top:10px}
 .section-head p{color:var(--muted);max-width:52ch}
-.link-arrow{font-weight:600;font-size:.95rem;display:inline-flex;gap:6px;align-items:center}
-.link-arrow:hover{text-decoration:underline;text-underline-offset:4px}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-.about h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.12;font-weight:800;margin-top:10px}
-.about p{color:var(--muted);font-size:1.05rem;margin-bottom:16px}
 .divisions{background:var(--soft)}
 .div-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .division{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;position:relative;transition:transform .25s,box-shadow .25s}
@@ -74,12 +57,6 @@ section.block{padding:96px 0}
 .tagline h2 span{color:var(--accent)}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .ph{background:repeating-linear-gradient(45deg,#ececec 0 12px,#f4f4f4 12px 24px);display:grid;place-items:center;color:#8a8a8a;font-size:.85rem;font-weight:500;text-align:center;padding:12px}
-.artist{display:block}
-.artist .photo{aspect-ratio:4/5;border-radius:18px;overflow:hidden;margin-bottom:14px;transition:transform .3s}
-.artist:hover .photo{transform:translateY(-4px)}
-.artist h3{font-size:1.15rem;letter-spacing:-.01em}
-.artist span{color:var(--muted);font-size:.92rem}
-.releases{background:var(--soft)}
 .release{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
 .release .cover{aspect-ratio:1}
 .release .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
@@ -109,11 +86,31 @@ section.block{padding:96px 0}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.about-top{background:var(--black);color:#fff;position:relative;overflow:hidden}
+.about-top::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 85% 10%,rgba(232,176,74,.28),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(120,90,255,.18),transparent 60%)}
+.about-top .wrap{position:relative;padding-top:96px;padding-bottom:96px;max-width:900px;text-align:center}
+.about-top .eyebrow{justify-content:center}
+.about-top h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;letter-spacing:-.04em;font-weight:800;margin:18px 0 22px}
+.about-top h1 span{color:var(--accent)}
+.about-top p{color:rgba(255,255,255,.75);font-size:1.1rem;margin:0 auto 14px;max-width:62ch}
+.num-badge{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#111;font-weight:800;font-size:.9rem;margin-bottom:10px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.artist-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.artist-card .photo{aspect-ratio:4/3}
+.artist-card .info{padding:24px}
+.artist-card h3{font-size:1.6rem;letter-spacing:-.02em;font-weight:800}
+.artist-card .role{color:var(--muted);font-size:.95rem;margin-bottom:18px}
+.social-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.social-btn{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:.95rem;transition:background .2s,color .2s,border-color .2s}
+.social-btn svg{width:20px;height:20px;flex:none}
+.social-btn:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.price{font-weight:800;font-size:1.1rem;margin:2px 0 12px}
+.buy{margin-top:auto;align-self:flex-start}
+#artists{background:var(--soft)}
+#shop{background:var(--soft)}
+@media (max-width:760px){.grid-2{grid-template-columns:1fr}}
 @media (max-width:960px){
 .div-grid,.vm{grid-template-columns:1fr}
-.hero .wrap{grid-template-columns:1fr;padding-top:80px;padding-bottom:80px}
-.hero-art{max-width:360px}
-.about .wrap{grid-template-columns:1fr;gap:32px}
 .grid-3{grid-template-columns:1fr 1fr}
 }
 @media (max-width:768px){
@@ -138,10 +135,11 @@ section.block{padding:72px 0}
 <a href="/" class="brand" aria-label="Starhood home">Starhood</a>
 <nav class="main-nav" id="main-nav" aria-label="Main">
 <ul>
-<li><a href="/">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#books">Books</a></li>
 <li><a href="#artists">Artists</a></li>
 <li><a href="#music">Music</a></li>
-<li><a href="#books">Books</a></li>
+<li><a href="#shop">Music for sale</a></li>
 </ul>
 </nav>
 <div class="header-actions">
@@ -151,111 +149,53 @@ section.block{padding:72px 0}
 </div>
 </header>
 <main>
-<section class="hero">
-<div class="wrap">
-<div>
-<span class="eyebrow">Music. Creativity. Publishing. Marketing.</span>
+<section id="about">
+<div class="about-top"><div class="wrap">
+<span class="eyebrow">1 · About Star Hood Group</span>
 <h1>Where creativity becomes <span>opportunity.</span></h1>
-<p>Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent.</p>
-<div class="ctas">
-<a href="#music" class="btn-pill btn-light">Listen to our releases</a>
-<a href="#artists" class="btn-pill btn-outline-light">Meet the artists</a>
-</div>
-</div>
-<div class="hero-art" aria-hidden="true">
-<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#e8b04a" stroke-width="1.2" opacity=".5"/><circle cx="50" cy="50" r="34" stroke="#fff" stroke-width="1" opacity=".25"/><circle cx="50" cy="50" r="22" stroke="#fff" stroke-width="1" opacity=".2"/><circle cx="50" cy="50" r="6" fill="#e8b04a"/><path d="M50 14l3.2 8.4 9 .6-7 5.6 2.3 8.7L50 32.6l-7.5 4.7 2.3-8.7-7-5.6 9-.6z" fill="#e8b04a"/></svg>
-<span class="tag">Star Hood Group</span>
-</div>
-</div>
-</section>
-<section class="block about" id="about">
-<div class="wrap">
-<div class="reveal">
-<span class="eyebrow dark">About us</span>
-<h2>A home for creativity, innovation, artistic expression, and business opportunities.</h2>
-</div>
-<div class="reveal">
 <p>Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent. Founded by music artist and entrepreneur Zither Organ (Rukundo Aimable), Star Hood Group is a home for creativity, innovation, artistic expression, and business opportunities.</p>
 <p>Operating as a creative hub, Star Hood Group brings together talented music artists, songwriters, music producers, video directors, authors, and other creative professionals under one platform.</p>
-</div>
-</div>
-</section>
-<section class="block divisions" id="divisions">
-<div class="wrap">
-<div class="section-head reveal">
-<div><span class="eyebrow dark">What we do</span><h2>Four creative divisions</h2></div>
-<p>Our company operates across four major creative divisions.</p>
-</div>
+<p style="color:var(--accent);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;margin-top:22px">Music. Creativity. Publishing. Marketing.</p>
+</div></div>
+<div class="block divisions" style="padding:80px 0"><div class="wrap">
+<div class="section-head reveal"><div><span class="eyebrow dark">What we do</span><h2>Four creative divisions</h2></div><p>Our company operates across four major creative divisions.</p></div>
 <div class="div-grid">
 <article class="division reveal"><span class="num">01</span><h3>Star Hood Music</h3><div class="sub">Music Rebel</div><p>Our music division is dedicated to artist and songwriter management, music development, production, and career growth. We bring together talented artists, songwriters, music producers, and music professionals to create, develop, and deliver exceptional musical projects. We believe in building careers, developing talent, and giving creative minds a platform to reach their full potential.</p></article>
 <article class="division reveal"><span class="num">02</span><h3>Star Hood Publishing</h3><div class="sub">House of Authors</div><p>We are also a publishing house committed to promoting literature, storytelling, knowledge, and creative writing. We provide a home for authors, writers, and storytellers, including R. Aimable and other emerging and established literary talents. Our mission is to bring meaningful stories and ideas to readers through publishing and distribution.</p></article>
 <article class="division reveal"><span class="num">03</span><h3>Star Hood Visuals</h3><div class="sub">Creative Production</div><p>We bring stories and artistic visions to life through visual creativity. Working with talented video directors and creative professionals, we develop music videos, visual content, and other creative productions that connect artists with their audiences.</p></article>
 <article class="division reveal"><span class="num">04</span><h3>Star Hood Marketing</h3><div class="sub">Creative Marketing Agency</div><p>We transform creativity into marketing opportunities. Through our artists, music, authors, and creative network, we develop promotional campaigns, brand collaborations, advertising opportunities, and innovative marketing solutions that connect businesses with audiences.</p></article>
-</div>
-</div>
-</section>
-<section class="block" id="vision">
-<div class="wrap">
+</div></div></div>
+<div class="block" style="padding:80px 0"><div class="wrap">
 <div class="vm">
 <div class="vm-card reveal"><span class="eyebrow">Our vision</span><p>To build a powerful creative ecosystem where music, literature, visual arts, and marketing work together to create opportunities, develop talent, inspire people, and build sustainable creative businesses.</p></div>
 <div class="vm-card reveal"><span class="eyebrow">Our mission</span><p>To discover talent, empower creators, manage artistic careers, publish meaningful works, and connect creativity with the global marketplace.</p></div>
 </div>
 <div class="tagline reveal"><h2>STAR HOOD GROUP — <span>Where Creativity Becomes Opportunity.</span></h2></div>
-</div>
+</div></div>
 </section>
-<section class="block" id="artists">
-<div class="wrap">
-<div class="section-head reveal">
-<div><span class="eyebrow dark">Our artists</span><h2>Meet the artists</h2></div>
-<a href="/artists" class="link-arrow">All artists →</a>
-</div>
-<div class="grid-3">
-<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
-<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
-<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
-</div>
-</div>
-</section>
-<section class="block releases" id="music">
-<div class="wrap">
-<div class="section-head reveal">
-<div><span class="eyebrow dark">Latest releases</span><h2>New music</h2></div>
-<a href="/music" class="link-arrow">All music →</a>
-</div>
-<div class="grid-3">
-<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
-</div>
-</div>
-</section>
-<section class="block" id="books">
-<div class="wrap">
-<div class="section-head reveal">
-<div><span class="eyebrow dark">Publishing</span><h2>Books</h2></div>
-<a href="/books" class="link-arrow">All books →</a>
-</div>
-<div class="grid-3">
-<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
-<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
-<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
-</div>
-</div>
-</section>
-<section class="block" id="contact" style="padding-top:0">
-<div class="wrap">
+<section class="block" id="books"><div class="wrap">
+<div class="section-head reveal"><div><span class="num-badge">2</span><br><span class="eyebrow dark">Publishing</span><h2>Star Hood Books</h2></div></div>
+<div class="grid-3"><a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a><a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a><a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a></div>
+</div></section>
+<section class="block" id="artists"><div class="wrap">
+<div class="section-head reveal"><div><span class="num-badge">3</span><br><span class="eyebrow dark">Our artists</span><h2>Star Hood Group Artists</h2></div></div>
+<div class="grid-2"><article class="artist-card reveal"><div class="photo ph">ZITHER ORGAN photo</div><div class="info"><h3>ZITHER ORGAN</h3><div class="role">Star Hood Group artist</div><div class="social-grid"><a class="social-btn" href="#" data-link="zither-organ-tiktok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.8 3.9 4 4.1v3.1c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6h.5v3.2a2.9 2.9 0 1 0 2.4 2.8V3h3.1z"/></svg>TikTok</a><a class="social-btn" href="#" data-link="zither-organ-instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="social-btn" href="#" data-link="zither-organ-youtube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7L10 9.3z"/></svg>YouTube</a><a class="social-btn" href="#" data-link="zither-organ-facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M14 8.5V7c0-.9.5-1.5 1.5-1.5H17V2.5h-2.5C12 2.5 10.5 4.2 10.5 6.8v1.7H8v3h2.5V21.5H14v-10h2.6l.4-3H14z"/></svg>Facebook</a></div></div></article><article class="artist-card reveal"><div class="photo ph">CARBON photo</div><div class="info"><h3>CARBON</h3><div class="role">Star Hood Group artist</div><div class="social-grid"><a class="social-btn" href="#" data-link="carbon-tiktok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.8 3.9 4 4.1v3.1c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6h.5v3.2a2.9 2.9 0 1 0 2.4 2.8V3h3.1z"/></svg>TikTok</a><a class="social-btn" href="#" data-link="carbon-instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="social-btn" href="#" data-link="carbon-youtube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7L10 9.3z"/></svg>YouTube</a><a class="social-btn" href="#" data-link="carbon-facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M14 8.5V7c0-.9.5-1.5 1.5-1.5H17V2.5h-2.5C12 2.5 10.5 4.2 10.5 6.8v1.7H8v3h2.5V21.5H14v-10h2.6l.4-3H14z"/></svg>Facebook</a></div></div></article></div>
+</div></section>
+<section class="block" id="music"><div class="wrap">
+<div class="section-head reveal"><div><span class="num-badge">4</span><br><span class="eyebrow dark">Listen</span><h2>Star Hood Artists Music</h2></div></div>
+<div class="grid-3"><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article></div>
+</div></section>
+<section class="block" id="shop"><div class="wrap">
+<div class="section-head reveal"><div><span class="num-badge">5</span><br><span class="eyebrow dark">Shop</span><h2>Star Hood Music for Sale</h2></div></div>
+<div class="grid-3"><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist</div><div class="price">Price</div><a href="#contact" class="btn-pill buy">Buy now</a></div></article><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist</div><div class="price">Price</div><a href="#contact" class="btn-pill buy">Buy now</a></div></article><article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist</div><div class="price">Price</div><a href="#contact" class="btn-pill buy">Buy now</a></div></article></div>
+</div></section>
+<section class="block" id="contact"><div class="wrap">
 <div class="cta reveal">
-<div>
-<h2>Want to work with Star Hood Group?</h2>
-<p>Artists, songwriters, producers, directors, authors and brands — get in touch and tell us about your project.</p>
+<div><span class="num-badge">6</span><h2>Contact us</h2>
+<p>Artists, songwriters, producers, directors, authors and brands — get in touch and tell us about your project.</p></div>
+<div class="ctas"><a href="mailto:hello@starhoodgroup.com" class="btn-pill btn-light">Email us</a></div>
 </div>
-<div class="ctas">
-<a href="mailto:hello@starhoodgroup.com" class="btn-pill btn-light">Email us</a>
-<a href="/contact" class="btn-pill btn-outline-light">Contact page</a>
-</div>
-</div>
-</div>
-</section>
+</div></section>
 </main>
 <footer class="site-footer">
 <div class="wrap">
@@ -270,7 +210,7 @@ section.block{padding:72px 0}
 </ul>
 <nav class="footer-links" aria-label="Footer">
 <span>&copy; <span id="year">2026</span> Star Hood Group</span>
-<a href="/contact">Contact</a>
+<a href="#contact">Contact</a>
 <a href="/terms">Terms &amp; Conditions</a>
 <a href="/privacy">Privacy</a>
 </nav>
