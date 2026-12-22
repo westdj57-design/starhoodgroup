@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Star Hood Group</title>
+<meta name="description" content="Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent. Music, publishing, visuals and marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a href="/" class="brand" aria-label="Star Hood Group home">STAR HOOD GROUP</a>
+<nav class="main-nav" id="main-nav" aria-label="Main"><ul><li><a href="/about.html" class="active">About Star Hood Group</a></li><li><a href="/books.html">Star Hood Books</a></li><li><a href="/artists.html">Star Hood Group Artists</a></li><li><a href="/music.html">Star Hood Artists Music</a></li><li><a href="/shop.html">Star Hood Music for Sale</a></li><li><a href="/contact.html">Contact Us</a></li></ul></nav>
+<button class="menu-toggle" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><a class="back" href="/">← Back to home</a><br><span class="num-badge">1</span><h1>About Star Hood Group</h1></div></section>
+<section class="block" style="padding:72px 0 40px"><div class="wrap about-text">
+<span class="eyebrow dark">Music. Creativity. Publishing. Marketing.</span><br><br>
+<p>Star Hood Group is a dynamic creative entertainment and media company built to discover, develop, manage, and empower creative talent. Founded by music artist and entrepreneur Zither Organ (Rukundo Aimable), Star Hood Group is a home for creativity, innovation, artistic expression, and business opportunities.</p>
+<p>Operating as a creative hub, Star Hood Group brings together talented music artists, songwriters, music producers, video directors, authors, and other creative professionals under one platform.</p>
+</div></section>
+<section class="block divisions" style="padding:72px 0"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow dark">What we do</span><h2>Four creative divisions</h2></div><p>Our company operates across four major creative divisions.</p></div>
+<div class="div-grid">
+<article class="division"><span class="num">01</span><h3>Star Hood Music</h3><div class="sub">Music Rebel</div><p>Our music division is dedicated to artist and songwriter management, music development, production, and career growth. We bring together talented artists, songwriters, music producers, and music professionals to create, develop, and deliver exceptional musical projects. We believe in building careers, developing talent, and giving creative minds a platform to reach their full potential.</p></article>
+<article class="division"><span class="num">02</span><h3>Star Hood Publishing</h3><div class="sub">House of Authors</div><p>We are also a publishing house committed to promoting literature, storytelling, knowledge, and creative writing. We provide a home for authors, writers, and storytellers, including R. Aimable and other emerging and established literary talents. Our mission is to bring meaningful stories and ideas to readers through publishing and distribution.</p></article>
+<article class="division"><span class="num">03</span><h3>Star Hood Visuals</h3><div class="sub">Creative Production</div><p>We bring stories and artistic visions to life through visual creativity. Working with talented video directors and creative professionals, we develop music videos, visual content, and other creative productions that connect artists with their audiences.</p></article>
+<article class="division"><span class="num">04</span><h3>Star Hood Marketing</h3><div class="sub">Creative Marketing Agency</div><p>We transform creativity into marketing opportunities. Through our artists, music, authors, and creative network, we develop promotional campaigns, brand collaborations, advertising opportunities, and innovative marketing solutions that connect businesses with audiences.</p></article>
+</div>
+</div></section>
+<section class="block" style="padding:72px 0"><div class="wrap">
+<div class="vm">
+<div class="vm-card"><span class="eyebrow">Our vision</span><p>To build a powerful creative ecosystem where music, literature, visual arts, and marketing work together to create opportunities, develop talent, inspire people, and build sustainable creative businesses.</p></div>
+<div class="vm-card"><span class="eyebrow">Our mission</span><p>To discover talent, empower creators, manage artistic careers, publish meaningful works, and connect creativity with the global marketplace.</p></div>
+</div>
+<div class="tagline"><h2>STAR HOOD GROUP — <span>Where Creativity Becomes Opportunity.</span></h2></div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<a href="/" class="brand" aria-label="Star Hood Group home">STAR HOOD GROUP</a>
+<div class="footer-right">
+<nav class="footer-links" aria-label="Footer">
+<span>&copy; <span id="year">2026</span> Star Hood Group</span>
+<a href="/contact.html">Contact</a>
+<a href="/terms">Terms &amp; Conditions</a>
+<a href="/privacy">Privacy</a>
+</nav>
+</div>
+</div>
+</footer>
+<script>
+const t=document.querySelector('.menu-toggle'),n=document.getElementById('main-nav');
+t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
