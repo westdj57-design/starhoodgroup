@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Star Hood Artists Music</title>
+<meta name="description" content="Listen to music from Star Hood Group artists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a href="/" class="brand" aria-label="Star Hood Group home">STAR HOOD GROUP</a>
+<nav class="main-nav" id="main-nav" aria-label="Main"><ul><li><a href="/about.html">About Star Hood Group</a></li><li><a href="/books.html">Star Hood Books</a></li><li><a href="/artists.html">Star Hood Group Artists</a></li><li><a href="/music.html" class="active">Star Hood Artists Music</a></li><li><a href="/shop.html">Star Hood Music for Sale</a></li><li><a href="/contact.html">Contact Us</a></li></ul></nav>
+<button class="menu-toggle" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><a class="back" href="/">← Back to home</a><br><span class="num-badge">4</span><h1>Star Hood Artists Music</h1></div></section>
+<section class="block"><div class="wrap"><div class="grid-3">
+<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+<article class="release"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+</div></div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<a href="/" class="brand" aria-label="Star Hood Group home">STAR HOOD GROUP</a>
+<div class="footer-right">
+<nav class="footer-links" aria-label="Footer">
+<span>&copy; <span id="year">2026</span> Star Hood Group</span>
+<a href="/contact.html">Contact</a>
+<a href="/terms">Terms &amp; Conditions</a>
+<a href="/privacy">Privacy</a>
+</nav>
+</div>
+</div>
+</footer>
+<script>
+const t=document.querySelector('.menu-toggle'),n=document.getElementById('main-nav');
+t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
