@@ -113,3 +113,6 @@ section.block{padding:96px 0}
 .main-nav a::after{display:none}
 }
 @media (max-width:560px){.tiles{grid-template-columns:1fr}.tile{min-height:120px}.grid-3{grid-template-columns:1fr}}
+
+.tile-wide{grid-column:1/-1;min-height:130px}
+@media (max-width:900px){.tile-wide{grid-column:auto}}

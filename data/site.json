@@ -635,8 +635,8 @@
   ]
  },
  "shop": {
-  "eyebrow": "Star Hood Studio",
-  "title": "Music for Sale & Studio Services",
+  "eyebrow": "Star Hood Studio & more",
+  "title": "Star Hood Services",
   "intro": "Want a song made for you? Our producers, songwriters and artists at Star Hood Studio can take your idea from a first melody to a finished, release-ready track. Choose a service below and message us. Tell us which one you need and we'll take it from there.",
   "services": [
    {
@@ -738,5 +738,68 @@
  "payment": {
   "momo": "0781514263",
   "name": "Rukundo Aimable"
+ },
+ "team": {
+  "intro": "The people behind Star Hood Group. Each team has its own duties, and every one of them is one message away. Use the buttons in each section to reach the right people.",
+  "groups": [
+   {
+    "key": "exec",
+    "title": "Executive Committee",
+    "duty": "The Executive Committee leads Star Hood Group. It sets the vision and direction of the company, signs artists and partners, approves contracts and makes the final decisions on projects, releases and investments.",
+    "contact": "Business proposals, partnerships, sponsorships and anything that needs a decision from the leadership.",
+    "members": [
+     {
+      "name": "Rukundo Aimable",
+      "role": "Founder & CEO",
+      "photo": "/images/rukundo-aimable-ceo.jpg"
+     }
+    ]
+   },
+   {
+    "key": "artists",
+    "title": "Artists",
+    "duty": "Our artists are the voice of Star Hood Group. They write, record and perform the music, create content for fans, represent the label on stage and on screen, and collaborate on features with other artists.",
+    "contact": "Bookings for shows and events, features and collaborations with our artists.",
+    "members": [
+     {
+      "name": "Zither Organ",
+      "role": "Artist · Singer & songwriter",
+      "photo": "/images/zither-organ-2.jpg"
+     },
+     {
+      "name": "Carbon",
+      "role": "Artist · Rapper & singer",
+      "photo": "/images/carbon-1.jpg"
+     }
+    ]
+   },
+   {
+    "key": "studio",
+    "title": "Producers & Engineers",
+    "duty": "Star Hood Studio’s producers and engineers turn ideas into finished records. They make the beats, produce the songs, record the vocals, and handle mixing and mastering so every track is ready for release.",
+    "contact": "Music production, beat making, mixing and mastering, and studio sessions.",
+    "members": [
+     {
+      "name": "Zither",
+      "aka": "a.k.a. Prod Juice",
+      "role": "Producer & Engineer",
+      "photo": "/images/zither-organ-3.jpg"
+     }
+    ]
+   },
+   {
+    "key": "finance",
+    "title": "Accountant",
+    "duty": "Finance keeps Star Hood Group running with trust. The accountant manages the company’s money, records every payment, issues receipts and invoices, and makes sure each deal is backed by the right paperwork.",
+    "contact": "Payments, receipts, invoices and questions about a payment you made.",
+    "members": [
+     {
+      "name": "Ndayishimiye Benjamin",
+      "role": "Accountant",
+      "photo": "/images/carbon-3.jpg"
+     }
+    ]
+   }
+  ]
  }
 }

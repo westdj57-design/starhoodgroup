@@ -250,3 +250,30 @@ body:has(.np) .site-footer{padding-bottom:90px}
 .sv-contact .sv-mail{color:var(--text)}
 @media (max-width:860px){.sv-grid{grid-template-columns:1fr}}
 .sv-contact .sv-wa,.sv-contact .sv-mail{flex:none;min-width:0;padding:0 18px}
+
+/* ===== Team ===== */
+.tm-intro{font-size:1.15rem;color:var(--muted);max-width:720px;margin-bottom:34px}
+.tm{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:36px;border-radius:26px;background:var(--soft);margin-bottom:22px}
+.tm:nth-child(odd) .tm-info{order:2}
+.tm-n{font-size:.85rem;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.tm h2{font-size:clamp(1.8rem,3.4vw,2.5rem);letter-spacing:-.035em;margin-top:6px}
+.tm-duty{font-size:1.05rem;color:#333;margin-top:12px}
+.tm-contact{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px}
+.tm-ck{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tm-contact p{margin-top:4px;font-size:.95rem}
+.tm-go{padding-top:14px}
+.tm-people{display:grid;grid-template-columns:1fr;gap:16px;max-width:360px;justify-self:center;width:100%}
+.tm-people.two{grid-template-columns:1fr 1fr;max-width:520px}
+.tm-p{margin:0}
+.tm-ph{aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:#ddd;box-shadow:0 24px 40px -28px rgba(0,0,0,.5)}
+.tm-ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.tm-p:hover .tm-ph img{transform:scale(1.04)}
+.tm-p figcaption{margin-top:12px}
+.tm-p b{display:block;font-size:1.15rem;letter-spacing:-.01em}
+.tm-p em{display:block;font-style:normal;color:var(--accent);font-weight:700;font-size:.9rem}
+.tm-p span{display:block;color:var(--muted);font-size:.9rem}
+.tm-exec{background:linear-gradient(160deg,#141210,#2b2622);color:#fff}
+.tm-exec .tm-duty{color:#d6cdc1}.tm-exec .tm-p span{color:#bdb4a8}
+.tm-exec .tm-contact{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.tm-exec .tm-ck{color:#bdb4a8}.tm-exec .sv-mail:hover{background:#fff;color:#111;border-color:#fff}
+@media (max-width:860px){.tm{grid-template-columns:1fr;padding:24px;gap:24px}.tm:nth-child(odd) .tm-info{order:0}.tm-people{justify-self:start}}
