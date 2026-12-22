@@ -44,8 +44,8 @@
     });
     var keep = h.style.cssText;
     h.classList.add('split'); h.style.color = '#ffd98a'; h.style.background = 'none'; h.style.webkitTextFillColor = '#ffd98a';
-    h.innerHTML = html;
-    setTimeout(function(){ h.textContent = txt; h.classList.remove('split'); h.style.cssText = keep; }, i*38 + 900);
+    h.setAttribute('aria-label', txt); h.innerHTML = html;
+    setTimeout(function(){ h.textContent = txt; h.classList.remove('split'); h.style.cssText = keep; h.removeAttribute('aria-label'); }, i*38 + 900);
   }
   document.querySelectorAll('.page-head h1,.home h1').forEach(split);
 
