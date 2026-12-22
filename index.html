@@ -3,31 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Starhood Group</title>
+<title>Starhood Group — Music label and publisher in Kigali</title>
+<meta name="description" content="Starhood Group is a music label and publisher based in Kigali, Rwanda.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--black:#0b0b0b;--text:#111;--muted:#4a4a4a;--bg:#fff;--max:1116px}
+:root{--black:#0b0b0b;--text:#111;--muted:#5a5a5a;--bg:#fff;--soft:#f3f3f3;--line:#e6e6e6;--accent:#e8b04a;--max:1116px}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
-body{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg);display:flex;flex-direction:column;min-height:100vh;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg);display:flex;flex-direction:column;min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.55}
 a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
-.site-header{background:var(--bg);position:sticky;top:0;z-index:50}
+.site-header{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);position:sticky;top:0;z-index:50;border-bottom:1px solid transparent;transition:border-color .2s}
+.site-header.scrolled{border-bottom-color:var(--line)}
 .site-header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:62px}
 .brand{font-weight:800;font-size:1.6rem;letter-spacing:-.035em;line-height:1;color:var(--black);justify-self:start}
 .main-nav ul{display:flex;gap:26px;list-style:none}
-.main-nav a{font-size:.97rem;font-weight:500;color:var(--text);padding:6px 0;position:relative}
+.main-nav a{font-size:.97rem;font-weight:500;padding:6px 0;position:relative}
 .main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--black);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
 .main-nav a:hover::after{transform:scaleX(1)}
 .header-actions{justify-self:end;display:flex;align-items:center;gap:10px}
-.btn-pill{display:inline-flex;align-items:center;justify-content:center;background:var(--black);color:#fff;font-weight:600;font-size:.93rem;height:39px;padding:0 18px;border-radius:999px;transition:transform .15s,background .2s}
+.btn-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--black);color:#fff;font-weight:600;font-size:.93rem;height:39px;padding:0 18px;border-radius:999px;transition:transform .15s,background .2s;border:1.5px solid var(--black)}
 .btn-pill:hover{background:#2a2a2a}
 .btn-pill:active{transform:scale(.97)}
+.btn-light{background:#fff;color:var(--black);border-color:#fff}
+.btn-light:hover{background:#eee}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .menu-toggle{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;align-items:center;justify-content:center;color:var(--black)}
 main{flex:1}
-.site-footer{background:#f3f3f3;border-top:1px solid #e6e6e6}
+.hero{background:var(--black);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 85% 10%,rgba(232,176,74,.28),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(120,90,255,.18),transparent 60%)}
+.hero .wrap{position:relative;padding-top:110px;padding-bottom:110px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.eyebrow::before{content:"";width:18px;height:1.5px;background:currentColor}
+.eyebrow.dark{color:var(--muted)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:18px 0 20px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:rgba(255,255,255,.72);font-size:1.1rem;max-width:46ch;margin-bottom:32px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{aspect-ratio:1;border-radius:24px;background:linear-gradient(135deg,#1d1d1d,#2a2418);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;position:relative}
+.hero-art svg{width:56%;opacity:.9}
+.hero-art .tag{position:absolute;left:18px;bottom:18px;font-size:.8rem;color:rgba(255,255,255,.55)}
+section.block{padding:96px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.1;font-weight:800;margin-top:10px}
+.link-arrow{font-weight:600;font-size:.95rem;display:inline-flex;gap:6px;align-items:center}
+.link-arrow:hover{text-decoration:underline;text-underline-offset:4px}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about h2{font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.12;font-weight:800;margin-top:10px}
+.about p{color:var(--muted);font-size:1.05rem;margin-bottom:16px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.pillar{border:1px solid var(--line);border-radius:16px;padding:22px}
+.pillar strong{display:block;font-size:1.05rem;margin-bottom:6px}
+.pillar span{color:var(--muted);font-size:.93rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ph{background:repeating-linear-gradient(45deg,#ececec 0 12px,#f4f4f4 12px 24px);display:grid;place-items:center;color:#8a8a8a;font-size:.85rem;font-weight:500;text-align:center;padding:12px}
+.artist{display:block}
+.artist .photo{aspect-ratio:4/5;border-radius:18px;overflow:hidden;margin-bottom:14px;transition:transform .3s}
+.artist:hover .photo{transform:translateY(-4px)}
+.artist h3{font-size:1.15rem;letter-spacing:-.01em}
+.artist span{color:var(--muted);font-size:.92rem}
+.releases{background:var(--soft)}
+.release{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.release .cover{aspect-ratio:1}
+.release .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.release h3{font-size:1.08rem}
+.release .meta{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.listen{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.listen a{font-size:.82rem;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line);transition:background .2s,border-color .2s}
+.listen a:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.book .cover{aspect-ratio:2/3;border-radius:10px;overflow:hidden;margin-bottom:14px;box-shadow:0 18px 30px -18px rgba(0,0,0,.35);transition:transform .3s}
+.book:hover .cover{transform:translateY(-4px) rotate(-.6deg)}
+.book h3{font-size:1.08rem}
+.book span{color:var(--muted);font-size:.92rem}
+.cta{background:var(--black);color:#fff;border-radius:28px;padding:64px 48px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(232,176,74,.35),transparent 65%)}
+.cta h2{font-size:clamp(1.8rem,3.4vw,2.5rem);letter-spacing:-.03em;line-height:1.1;font-weight:800;max-width:18ch;position:relative}
+.cta p{color:rgba(255,255,255,.7);margin-top:10px;max-width:44ch;position:relative}
+.cta .ctas{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+.site-footer{background:var(--soft);border-top:1px solid var(--line)}
 .site-footer .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:22px;padding-top:40px;padding-bottom:48px}
 .footer-right{display:flex;flex-direction:column;align-items:center;gap:18px}
 .socials{display:flex;align-items:center;justify-content:center;gap:20px;list-style:none}
@@ -36,6 +93,15 @@ main{flex:1}
 .socials svg{width:20px;height:20px}
 .footer-links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 28px;font-size:.93rem;color:var(--muted)}
 .footer-links a:hover{color:var(--black);text-decoration:underline;text-underline-offset:3px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:960px){
+.hero .wrap{grid-template-columns:1fr;padding-top:80px;padding-bottom:80px}
+.hero-art{max-width:360px}
+.about .wrap{grid-template-columns:1fr;gap:32px}
+.grid-3{grid-template-columns:1fr 1fr}
+}
 @media (max-width:768px){
 .site-header .wrap{grid-template-columns:1fr auto}
 .menu-toggle{display:inline-flex}
@@ -45,7 +111,11 @@ main{flex:1}
 .main-nav li a{display:block;padding:14px 0;border-bottom:1px solid #f0f0f0}
 .main-nav a::after{display:none}
 .header-actions .btn-pill{height:36px;padding:0 14px;font-size:.88rem}
+section.block{padding:72px 0}
+.pillars{grid-template-columns:1fr}
+.cta{padding:44px 28px}
 }
+@media (max-width:540px){.grid-3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -55,19 +125,103 @@ main{flex:1}
 <nav class="main-nav" id="main-nav" aria-label="Main">
 <ul>
 <li><a href="/">Home</a></li>
-<li><a href="/artists">Artists</a></li>
-<li><a href="/music">Music</a></li>
-<li><a href="/books">Books</a></li>
+<li><a href="#artists">Artists</a></li>
+<li><a href="#music">Music</a></li>
+<li><a href="#books">Books</a></li>
 </ul>
 </nav>
 <div class="header-actions">
-<a href="/contact" class="btn-pill">Contact us</a>
+<a href="#contact" class="btn-pill">Contact us</a>
 <button class="menu-toggle" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
 </header>
 <main>
-<!-- Page content goes here -->
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="eyebrow">Music label &amp; publisher · Kigali</span>
+<h1>Music and stories <span>from Kigali</span> to the world.</h1>
+<p>Starhood Group is a music label and publisher based in Kigali, Rwanda. We release music and publish books by the artists and writers we believe in.</p>
+<div class="ctas">
+<a href="#music" class="btn-pill btn-light">Listen to our releases</a>
+<a href="#artists" class="btn-pill btn-outline-light">Meet the artists</a>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#e8b04a" stroke-width="1.2" opacity=".5"/><circle cx="50" cy="50" r="34" stroke="#fff" stroke-width="1" opacity=".25"/><circle cx="50" cy="50" r="22" stroke="#fff" stroke-width="1" opacity=".2"/><circle cx="50" cy="50" r="6" fill="#e8b04a"/><path d="M50 14l3.2 8.4 9 .6-7 5.6 2.3 8.7L50 32.6l-7.5 4.7 2.3-8.7-7-5.6 9-.6z" fill="#e8b04a"/></svg>
+<span class="tag">Starhood Group</span>
+</div>
+</div>
+</section>
+<section class="block about">
+<div class="wrap">
+<div class="reveal">
+<span class="eyebrow dark">About us</span>
+<h2>A home for artists and writers in Kigali.</h2>
+</div>
+<div class="reveal">
+<p>Starhood Group is a music label and publisher in Kigali. We work with artists on their releases and with writers on their books, and share their work with listeners and readers everywhere.</p>
+<div class="pillars">
+<div class="pillar"><strong>Music</strong><span>Recording, releasing and promoting our artists' music.</span></div>
+<div class="pillar"><strong>Publishing</strong><span>Bringing books by our writers to readers.</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="block" id="artists">
+<div class="wrap">
+<div class="section-head reveal">
+<div><span class="eyebrow dark">Our artists</span><h2>Meet the artists</h2></div>
+<a href="/artists" class="link-arrow">All artists →</a>
+</div>
+<div class="grid-3">
+<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
+<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
+<a class="artist reveal" href="#"><div class="photo ph">Artist photo</div><h3>Artist name</h3><span>Genre</span></a>
+</div>
+</div>
+</section>
+<section class="block releases" id="music">
+<div class="wrap">
+<div class="section-head reveal">
+<div><span class="eyebrow dark">Latest releases</span><h2>New music</h2></div>
+<a href="/music" class="link-arrow">All music →</a>
+</div>
+<div class="grid-3">
+<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+<article class="release reveal"><div class="cover ph">Cover art</div><div class="body"><h3>Song title</h3><div class="meta">Artist · Year</div><div class="listen"><a href="#">Spotify</a><a href="#">Apple Music</a><a href="#">YouTube</a></div></div></article>
+</div>
+</div>
+</section>
+<section class="block" id="books">
+<div class="wrap">
+<div class="section-head reveal">
+<div><span class="eyebrow dark">Publishing</span><h2>Books</h2></div>
+<a href="/books" class="link-arrow">All books →</a>
+</div>
+<div class="grid-3">
+<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
+<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
+<a class="book reveal" href="#"><div class="cover ph">Book cover</div><h3>Book title</h3><span>Author</span></a>
+</div>
+</div>
+</section>
+<section class="block" id="contact" style="padding-top:0">
+<div class="wrap">
+<div class="cta reveal">
+<div>
+<h2>Want to work with Starhood?</h2>
+<p>Artists, writers and partners — get in touch and tell us about your project.</p>
+</div>
+<div class="ctas">
+<a href="mailto:hello@starhoodgroup.com" class="btn-pill btn-light">Email us</a>
+<a href="/contact" class="btn-pill btn-outline-light">Contact page</a>
+</div>
+</div>
+</div>
+</section>
 </main>
 <footer class="site-footer">
 <div class="wrap">
@@ -92,6 +246,11 @@ main{flex:1}
 <script>
 const toggle=document.querySelector('.menu-toggle'),nav=document.getElementById('main-nav');
 toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open);toggle.setAttribute('aria-label',open?'Close menu':'Open menu');});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const header=document.querySelector('.site-header');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>8));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
