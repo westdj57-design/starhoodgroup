@@ -48,6 +48,16 @@
      "usd": 1
     },
     {
+     "name": "Kinyarwanda Edition",
+     "title": "Umutima w’Imfura",
+     "lang": "rw",
+     "pages": 18,
+     "note": "Umutima w’Imfura: the 18-page edition written in Kinyarwanda. Umusirikare ufite inshingano, umuntu ufite inzozi.",
+     "cover": "/images/umutima-wimfura-cover.jpg",
+     "rwf": 1000,
+     "usd": 1
+    },
+    {
      "name": "Full Edition",
      "pages": 48,
      "note": "The complete book: every chapter, plus advice to fellow firstborns.",
@@ -58,7 +68,11 @@
    "bundle": {
     "name": "Both editions",
     "rwf": 2000,
-    "usd": 2
+    "usd": 2,
+    "of": [
+     0,
+     2
+    ]
    },
    "gift": {
     "title": "IMFURA",
