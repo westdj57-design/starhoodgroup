@@ -279,8 +279,12 @@ body:has(.np) .site-footer{padding-bottom:90px}
 @media (max-width:860px){.tm{grid-template-columns:1fr;padding:24px;gap:24px}.tm:nth-child(odd) .tm-info{order:0}.tm-people{justify-self:start}}
 
 /* Kinyarwanda edition + spinning covers */
-.eds-grid{grid-template-columns:repeat(4,1fr)}
-@media (max-width:1100px) and (min-width:901px){.eds-grid{grid-template-columns:repeat(2,1fr)}}
+.eds-grid{grid-template-columns:repeat(2,1fr);max-width:920px;margin:0 auto}
+@media (min-width:621px) and (max-width:900px){.ed{flex-direction:column}.ed-art{width:auto;padding:26px 0 22px}}
+@media (max-width:620px){.eds-grid{grid-template-columns:1fr}.ed{flex-direction:row}.ed-art{width:42%;padding:20px 12px}.ed-body{min-width:0}}
+@media (max-width:420px){.ed{flex-direction:column}.ed-art{width:auto;padding:26px 0 20px}}
+.ed h3,.ed p,.ed-buy{overflow-wrap:anywhere}
+.ed-buy{padding:0 14px;min-height:48px;height:auto}
 .ed-tt{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:1.05rem;color:var(--gold-lo,#b9822a);margin-top:2px}
 .ed-book .bk3d,.ed:hover .ed-book .bk3d{animation:edSpin 9s var(--sd,0s) linear infinite;transition:none}
 .ed:hover .ed-book .bk3d{animation-play-state:paused}
